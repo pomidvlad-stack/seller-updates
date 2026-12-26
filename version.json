@@ -1,0 +1,26 @@
+{
+ "version": 11,
+ "notes": "стартовая версия",
+ "files": [
+  {
+   "name": "START_Seller.bat",
+   "sha256": "dfe5837cef374463ca0dc5c18d4f16a666a497a60609c7cac5a78b9c25a920d7"
+  },
+  {
+   "name": "STREET_Helper.ps1",
+   "sha256": "8411e5b355e920b7290dbbca43f829ab58a09fc3e8c7ca89fca30e59d9a5bb66"
+  },
+  {
+   "name": "STREET_Wiki.ps1",
+   "sha256": "2abb5383119995ad93986b7611a84dde4d263c803d5d629e87e7b79ccf6cf216"
+  },
+  {
+   "name": "Seller.html",
+   "sha256": "b2e9987e54a8ec53b759051dc41d8508510ad24d91f7b1a6f76d3ded0ecd07fc"
+  },
+  {
+   "name": "player.html",
+   "sha256": "a5f16bf30f1464a5b13f16b5c6ffaa6e8d09dce2f53d75c246d98a8737f790ac"
+  }
+ ]
+}
